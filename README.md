@@ -1,6 +1,8 @@
 # EE-559-project
 _Final mini-project for EE-559 course at EPFL (Spring 2025)_
 
+**Note: This code is a copy of the repository found under `https://github.com/alexcaldarone/EE-559-project`**
+
 **Project description:** In this work, we present a multimodal approach to detecting hateful content in short videos by leveraging CLIP embeddings and finetuning them. We demonstrate that swapping or masking one modality (visual or textual) can significantly degrade classification performance -- an effect we term ``hateful content masking" -- and show that incorporating such adversarially masked samples into training enhances model robustness. Our experiments reveal that textual embeddings are particularly informative for hate detection.
 
 
@@ -173,3 +175,4 @@ The `notebooks/` directory contains the notebook used to analyse the results and
 - Alex John Caldarone, `alex.caldarone@epfl.ch`
 - Stephan Hengl, `stephan.hengl@epfl.ch`
 - Samuel Ahou, `samuel.ahou@epfl.ch`
+
